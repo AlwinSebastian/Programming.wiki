@@ -1,0 +1,67 @@
+Welcome to the Programming wiki!
+________________________________
+________________________________
+
+         C
+-----------------------
+#include<stdio.h>
+void main()
+ {
+   printf("Hello world");
+  }
+_____________________
+
+        python
+---------------------
+
+print "Hello world"
+
+___________________________
+
+        Java
+----------------------
+
+class helloWorld
+
+{
+ public static void main ( String[] args)
+  {
+    System.out.println("Hello world");
+   }
+}
+
+________________________________________
+
+          PHP
+------------------------------------
+
+<?php
+  echo "Hello world";
+?>
+
+_________________________________________
+
+        Javascript
+---------------------------------
+
+<HTML>
+<HEAD>
+<TITLE>HELLO WORLD PROGRAM</TITLE>
+</HEAD>
+<BODY>
+<SCRIPT Language="Javascript">
+  function printhw()
+     {
+       document.write("Hello world");
+     }
+</SCRIPT>
+<INPUT Type="button" onClick="printhw()" >
+
+</BODY>
+</HTML>
+
+
+
+
+
+
